@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Private Retreat in Tucker, GA | Luxury Retreat Living</title>
+  <meta name="description" content="Discover a peaceful, refined, move-in ready retreat in Tucker, GA. Cozy fireplace, natural light, and resort-style amenities in a quiet community." />
+
+  <meta property="og:title" content="Your Private Retreat in Tucker, GA" />
+  <meta property="og:description" content="Peaceful. Refined. Move-In Ready. Explore this luxury retreat with fireplace, natural light, and resort-style amenities." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.zillow.com/homedetails/1387-Branch-Dr-Tucker-GA-30084/14775266_zpid/" />
+  <meta property="og:image" content="images/AppAd.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --panel: #111720;
+      --panel-soft: rgba(255, 255, 255, 0.06);
+      --text: #ffffff;
+      --text-muted: rgba(255, 255, 255, 0.78);
+      --accent: #2fbf9b;
+      --accent-strong: #1fa782;
+      --border-soft: rgba(255, 255, 255, 0.12);
+      --shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      --radius: 16px;
+      --max-width: 1200px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      padding: 56px 20px;
+      position: relative;
+    }
+
+    .section:first-of-type {
+      padding-top: 40px;
+    }
+
+    .section::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: 86%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent);
+      transform: translateX(-50%);
+    }
+
+    .section:last-of-type::after {
+      display: none;
+    }
+
+    h1, h2, h3 {
+      font-family: "Sora", sans-serif;
+      letter-spacing: 0.2px;
+      color: var(--text);
+    }
+
+    h1 {
+      font-size: clamp(34px, 4vw, 62px);
+      line-height: 1.08;
+      font-weight: 700;
+      text-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+    }
+
+    h2 {
+      font-size: clamp(22px, 2.6vw, 34px);
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 24px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 600;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease, border-color .18s ease;
+      cursor: pointer;
+      white-space: nowrap;
+      outline: none;
+    }
+
+    .btn:focus-visible {
+      box-shadow: 0 0 0 3px rgba(47, 191, 155, 0.35);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #07130f;
+      box-shadow: 0 12px 26px rgba(47, 191, 155, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      background: var(--accent-strong);
+      box-shadow: 0 16px 30px rgba(47, 191, 155, 0.45);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline:hover {
+      transform: translateY(-1px);
+      border-color: rgba(255, 255, 255, 0.7);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-1px);
+      background: rgba(255, 255, 255, 0.14);
+    }
+    .btn-zillow {
+      background: #e53935;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 12px 26px rgba(229, 57, 53, 0.35);
+    }
+
+    .btn-zillow:hover {
+      transform: translateY(-1px);
+      background: #cf2e2b;
+      box-shadow: 0 16px 30px rgba(229, 57, 53, 0.45);
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      color: #ffffff;
+      background: url("images/AppAd.webp") center/cover no-repeat;
+      margin: 0;
+      padding: 0;
+      width: 100vw;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at center, rgba(11,15,20,0.15) 0%, rgba(11,15,20,0.55) 55%, rgba(11,15,20,0.85) 100%),
+        linear-gradient(180deg, rgba(11,15,20,0.75) 0%, rgba(11,15,20,0.2) 45%, rgba(11,15,20,0.75) 100%);
+      z-index: 1;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="120" height="120" filter="url(%23n)" opacity="0.08"/></svg>');
+      opacity: 0.25;
+      mix-blend-mode: soft-light;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+
+    .hero-content {
+      text-align: center;
+      max-width: 900px;
+      padding: 110px 20px 90px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .hero-address {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(15, 20, 28, 0.55);
+      border: 1px solid rgba(255,255,255,0.14);
+      backdrop-filter: blur(14px);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.9);
+      margin: 16px 0 10px;
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.05rem;
+      margin: 10px 0 24px;
+      text-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .hero-stats {
+      margin-top: 20px;
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .hero-stat {
+      background: rgba(15, 20, 28, 0.55);
+      border: 1px solid rgba(255,255,255,0.14);
+      backdrop-filter: blur(14px);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.85);
+      font-weight: 600;
+    }
+
+
+    .fade-section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .lifestyle-grid {
+      display: grid;
+      gap: 24px;
+      grid-template-columns: 1fr;
+      align-items: center;
+    }
+
+    .lifestyle-card,
+    .feature-card,
+    .investment-card {
+      background: rgba(17, 23, 32, 0.72);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .lifestyle-card {
+      padding: 26px;
+    }
+
+    .lifestyle-card p {
+      font-size: 1.02rem;
+    }
+
+    .special-tags {
+      margin-top: 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    .features-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      margin-top: 20px;
+    }
+
+    .feature-card {
+      padding: 16px;
+      text-align: center;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .gallery-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 28px;
+      margin-bottom: 28px;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.3);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.04);
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 10, 14, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 99;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 900px;
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .investment-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 18px;
+    }
+
+    .investment-card {
+      padding: 22px;
+    }
+
+    .scarcity {
+      margin-top: 18px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .cta-section {
+      text-align: center;
+      background: linear-gradient(180deg, rgba(47, 191, 155, 0.08), rgba(11, 15, 20, 0.9));
+    }
+
+    .cta-section h2 {
+      margin-bottom: 16px;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 14px;
+    }
+
+    footer {
+      padding: 26px 0 34px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      background: var(--bg);
+    }
+
+    @media (min-width: 900px) {
+      .hero-actions,
+      .cta-actions {
+        flex-direction: row;
+      }
+
+      .lifestyle-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+      }
+    }
+
+    @media (max-width: 899px) {
+      .hero-stats {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .section {
+        padding: 40px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <h1>Your Private Retreat in Tucker, GA</h1>
+      <div class="hero-address">1387 Branch Dr, Tucker, GA 30084</div>
+      <p>Peaceful. Refined. Move-In Ready.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">$152,000 · 1 Bed · 1 Bath</div>
+        <div class="hero-stat">884 Sq Ft · Condo · Built 1983</div>
+        <div class="hero-stat">$189/mo HOA · Est. $1,144/mo</div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-zillow" href="https://www.zillow.com/homedetails/1387-Branch-Dr-Tucker-GA-30084/14775266_zpid/" target="_blank" rel="noopener">View on Zillow</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section fade-section" id="lifestyle">
+    <div class="container lifestyle-grid">
+      <div>
+        <h2>Curated Calm</h2>
+        <p>Natural light, a cozy fireplace, and a quiet, tree-lined community—this Tucker condo feels like a calm retreat with everyday convenience.</p>
+        <div class="special-tags">SPARKLING POOL • TENNIS COURT • CLUBHOUSE • FIREPLACE • WALK-IN CLOSET • BEAUTIFULLY MAINTAINED GROUNDS • QUICK I-85/I-285 ACCESS</div>
+      </div>
+      <div class="lifestyle-card">
+        <p>Welcome home to a warm, well-kept condo in the heart of Tucker. Bright natural light fills the open layout, and the living space is centered around a cozy fireplace—perfect for relaxed evenings and easy entertaining. The bedroom offers a peaceful retreat with a generous walk-in closet, and the community amenities—pool, tennis, and clubhouse—make it easy to enjoy the lifestyle.</p>
+        <p>With quick access to I-85, I-285, and downtown Tucker, you’re minutes from restaurants, cafés, shopping, and daily essentials—while still tucked into a calm, welcoming neighborhood. Come see it in person and feel the difference.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section fade-section" id="features">
+    <div class="container">
+      <h2>Signature Features</h2>
+      <div class="features-grid">
+        <div class="feature-card">1 Bedroom</div>
+        <div class="feature-card">1 Bathroom</div>
+        <div class="feature-card">884 Sq Ft</div>
+        <div class="feature-card">Fireplace</div>
+        <div class="feature-card">Pool Access</div>
+        <div class="feature-card">Tennis Courts</div>
+        <div class="feature-card">Clubhouse</div>
+        <div class="feature-card">Quiet Community</div>
+        <div class="feature-card">$189/mo HOA</div>
+        <div class="feature-card">Condominium</div>
+        <div class="feature-card">Built 1983</div>
+        <div class="feature-card">Walk-In Closet</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section fade-section" id="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-full="images/AppAd.webp">
+          <img src="images/AppAd.webp" alt="Property photo 1" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd1.webp">
+          <img src="images/AppAd1.webp" alt="Property photo 2" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd2.webp">
+          <img src="images/AppAd2.webp" alt="Property photo 3" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd3.webp">
+          <img src="images/AppAd3.webp" alt="Property photo 4" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd4.webp">
+          <img src="images/AppAd4.webp" alt="Property photo 5" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd5.webp">
+          <img src="images/AppAd5.webp" alt="Property photo 6" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd6.webp">
+          <img src="images/AppAd6.webp" alt="Property photo 7" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd7.webp">
+          <img src="images/AppAd7.webp" alt="Property photo 8" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd8.webp">
+          <img src="images/AppAd8.webp" alt="Property photo 9" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd9.webp">
+          <img src="images/AppAd9.webp" alt="Property photo 10" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd10.webp">
+          <img src="images/AppAd10.webp" alt="Property photo 11" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd11.webp">
+          <img src="images/AppAd11.webp" alt="Property photo 12" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd12.webp">
+          <img src="images/AppAd12.webp" alt="Property photo 13" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd13.webp">
+          <img src="images/AppAd13.webp" alt="Property photo 14" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd14.webp">
+          <img src="images/AppAd14.webp" alt="Property photo 15" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd15.webp">
+          <img src="images/AppAd15.webp" alt="Property photo 16" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd16.webp">
+          <img src="images/AppAd16.webp" alt="Property photo 17" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd17.webp">
+          <img src="images/AppAd17.webp" alt="Property photo 18" />
+        </div>
+        <div class="gallery-item" data-full="images/AppAd18.webp">
+          <img src="images/AppAd18.webp" alt="Property photo 19" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section fade-section" id="investment">
+    <div class="container">
+      <h2>Perfect For</h2>
+      <div class="investment-grid">
+        <div class="investment-card">
+          <h3>First-Time Buyers</h3>
+          <p>Start your next chapter in a home that feels polished, welcoming, and easy to maintain.</p>
+        </div>
+        <div class="investment-card">
+          <h3>Professionals</h3>
+          <p>Unwind in a peaceful community with resort-style amenities after busy workdays.</p>
+        </div>
+        <div class="investment-card">
+          <h3>Investors</h3>
+          <p>Secure a refined, in-demand property with timeless appeal and strong rental potential.</p>
+        </div>
+      </div>
+      <div class="scarcity">Private tours are limited this week—schedule yours today.</div>
+    </div>
+  </section>
+
+  <section class="section cta-section fade-section" id="cta">
+    <div class="container">
+      <h2>This Opportunity Won’t Last.</h2>
+      <div class="cta-actions">
+        <a class="btn btn-zillow" href="https://www.zillow.com/homedetails/1387-Branch-Dr-Tucker-GA-30084/14775266_zpid/" target="_blank" rel="noopener">View on Zillow</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div>ALEXANDER GOKHMAN, Realco Brokers, Inc. 404-786-0988</div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <img src="" alt="Enlarged property view" />
+  </div>
+
+  <script>
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    document.querySelectorAll(".fade-section").forEach((section) => {
+      observer.observe(section);
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = lightbox.querySelector("img");
+
+    document.querySelectorAll(".gallery-item").forEach((item) => {
+      item.addEventListener("click", () => {
+        const full = item.getAttribute("data-full");
+        lightboxImage.src = full;
+        lightbox.classList.add("active");
+      });
+    });
+
+    lightbox.addEventListener("click", () => {
+      lightbox.classList.remove("active");
+    });
+  </script>
+</body>
+</html>
